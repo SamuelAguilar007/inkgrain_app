@@ -1,0 +1,85 @@
+{
+  "id": "./",
+  "name": "Inkgrain",
+  "short_name": "Inkgrain",
+  "description": "Plumones y acuarela para lápiz digital. © 2026 Samuel Alejandro Aguilar Martínez. Todos los derechos reservados.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "orientation": "any",
+  "background_color": "#0e1013",
+  "theme_color": "#151920",
+  "categories": [
+    "design",
+    "graphics",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/inkgrain.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lienzo nuevo",
+      "short_name": "Nuevo",
+      "url": "./?accion=nuevo",
+      "icons": [
+        {
+          "src": "icons/sc-nuevo.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Acuarela",
+      "short_name": "Acuarela",
+      "url": "./?herramienta=water",
+      "icons": [
+        {
+          "src": "icons/sc-acuarela.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "http://localhost:47615/manifest.webmanifest"
+    }
+  ]
+}

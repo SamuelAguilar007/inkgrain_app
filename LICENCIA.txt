@@ -1,0 +1,20 @@
+INKGRAIN · Licencia de uso
+Copyright © 2026 Samuel Alejandro Aguilar Martínez. Todos los derechos reservados.
+
+Inkgrain (código fuente, interfaz, logotipo, símbolo, íconos, textos y documentación)
+es obra de Samuel Alejandro Aguilar Martínez, su creador y titular.
+
+Queda prohibido copiar, modificar, redistribuir, sublicenciar, vender o publicar
+este software o su identidad gráfica, total o parcialmente, sin autorización
+previa y por escrito del titular.
+
+Se permite usar la aplicación para crear dibujos. Los dibujos que cada persona
+crea con Inkgrain son de su autor y no forman parte de esta licencia.
+
+Componentes de terceros:
+- El logotipo "inkgrain" se trazó a partir de la fuente Source Serif 4 (Adobe),
+  licencia SIL Open Font License 1.1. La fuente no se distribuye con la app;
+  solo sus contornos convertidos en el logotipo, uso permitido por esa licencia.
+- No hay otras bibliotecas, servicios ni código de terceros.
+
+EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍAS DE NINGÚN TIPO.
